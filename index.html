@@ -4,34 +4,34 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<!-- ═══════════════════════════════════════════════════════════
+<!-- ═══════════════════════════════════════════════════════════════
      PREVENT INDEXING BY ALL SEARCH ENGINES / CRAWLERS
-     The universal "robots" tag is respected by every compliant
-     crawler. The bot-specific tags below are belt-and-braces
-     for the major engines. Do NOT add "Disallow: /" to
-     robots.txt — that would stop bots from fetching this page
-     and therefore from ever seeing these noindex tags.
-     ═══════════════════════════════════════════════════════════ -->
-<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, notranslate">
-<meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+     - "robots" is the universal tag, honoured by every compliant
+       crawler. The per-bot tags below are belt-and-braces for the
+       major engines.
+     - Do NOT add "Disallow: /" to robots.txt: that would stop bots
+       from fetching this page, so they would never see these tags.
+     - GitHub Pages cannot set custom HTTP headers (X-Robots-Tag),
+       so meta tags are the only available mechanism.
+     ═══════════════════════════════════════════════════════════════ -->
+<meta name="robots"         content="noindex, nofollow, noarchive, nosnippet, noimageindex, notranslate">
+<meta name="googlebot"      content="noindex, nofollow, noarchive, nosnippet, noimageindex">
 <meta name="googlebot-news" content="noindex, nofollow">
-<meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet">
-<meta name="slurp" content="noindex, nofollow, noarchive">          <!-- Yahoo -->
-<meta name="duckduckbot" content="noindex, nofollow">              <!-- DuckDuckGo -->
-<meta name="yandex" content="noindex, nofollow">                   <!-- Yandex -->
-<meta name="yandexbot" content="noindex, nofollow">
-<meta name="baiduspider" content="noindex, nofollow">              <!-- Baidu -->
-<meta name="applebot" content="noindex, nofollow">                 <!-- Apple Spotlight / Siri -->
-<meta name="ia_archiver" content="noindex, nofollow">              <!-- Internet Archive / Wayback (legacy) -->
-<meta name="referrer" content="no-referrer">
-
+<meta name="bingbot"        content="noindex, nofollow, noarchive, nosnippet">
+<meta name="slurp"          content="noindex, nofollow, noarchive">        <!-- Yahoo -->
+<meta name="duckduckbot"    content="noindex, nofollow">                  <!-- DuckDuckGo -->
+<meta name="yandex"         content="noindex, nofollow">                  <!-- Yandex -->
+<meta name="yandexbot"      content="noindex, nofollow">
+<meta name="baiduspider"    content="noindex, nofollow">                  <!-- Baidu -->
+<meta name="applebot"       content="noindex, nofollow">                  <!-- Apple Spotlight / Siri -->
+<meta name="ia_archiver"    content="noindex, nofollow">                  <!-- Internet Archive / Wayback (legacy) -->
 
 <!-- ── EDIT: page title & meta description ───────────────────────── -->
 <title>Alex Morgan — Senior Strategy &amp; Operations Manager</title>
 <meta name="description" content="Curriculum vitae of Alex Morgan, Senior Strategy &amp; Operations Manager.">
 <meta name="author" content="Alex Morgan">
 
-<!-- Optional: remove these two lines to go fully dependency-free -->
+<!-- Optional: remove these lines to go fully dependency-free -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
