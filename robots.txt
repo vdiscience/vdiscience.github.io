@@ -1,2 +1,4 @@
+# Allow crawling so crawlers can see the noindex meta tags on the CV page.
+# Indexing is prevented by <meta name="robots" content="noindex, ...">.
 User-agent: *
-Disallow: /
+Allow: /
