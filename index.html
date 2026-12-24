@@ -1,1 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
+<!-- ── EDIT: page title & meta description ───────────────────────── -->
+<title>Alex Morgan — Senior Strategy &amp; Operations Manager</title>
+<meta name="description" content="Curriculum vitae of Alex Morgan, Senior Strategy &amp; Operations Manager.">
+<meta name="author" content="Alex Morgan">
+
+<!-- Optional: remove these two lines to go fully dependency-free -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ═══════════════════════════════════════════════════════════════
+   DESIGN TOKENS
+   ═══════════════════════════════════════════════════════════════ */
+:root{
+  --navy:        #10243b;
+  --navy-mid:    #1b3a5c;
+  --accent:      #2b7bb9;
+  --accent-soft: #9fc3dd;
+  --ink:         #1a2027;
+  --text:        #3c454f;
+  --muted:       #5b6773;
+  --line:        #e3e8ee;
+  --line-soft:   #eef1f5;
+  --bg:          #eef1f5;
+  --card:        #ffffff;
+  --radius:      12px;
+}
+
+*,*::before,*::after{ box-sizing:border-box; }
+
+html{ -webkit-text-size-adjust:100%; }
+
+body{
+  margin:0;
+  padding:40px 20px 64px;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
+              "Helvetica Neue",Arial,sans-serif;
+  font-size:15px;
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   PAGE SHELL
+   ═══════════════════════════════════════════════════════════════ */
+.page{
+  max-width:880px;
+  margin:0 auto;
+  background:var(--card);
+  border-radius:var(--radius);
+  box-shadow:0 1px 2px rgba(16,36,59,.06),
+             0 12px 32px rgba(16,36,59,.09);
+  overflow:hidden;
+}
+
+/* ── Header band ─────────────────────────────────────────────── */
+.header{
+  background:linear-gradient(135deg,var(--navy) 0%,var(--navy-mid) 100%);
+  color:#fff;
+  padding:36px 44px 30px;
+  border-bottom:3px solid var(--accent);
+}
+
+.header-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+h1{
+  margin:0;
+  font-size:32px;
+  font-weight:700;
+  letter-spacing:-.5px;
+  line-height:1.15;
+}
+
+.role{
+  margin:8px 0 0;
+  font-size:12.5px;
+  font-weight:600;
+  letter-spacing:.09em;
+  text-transform:uppercase;
+  color:var(--accent-soft);
+}
+
+/* Contact row */
+.contact{
+  list-style:none;
+  margin:22px 0 0;
+  padding:0;
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px 0;
+  font-size:13.5px;
+  color:#cfe0ee;
+}
+.contact li{ display:flex; align-items:center; }
+.contact li + li::before{
+  content:"";
+  width:4px; height:4px;
+  border-radius:50%;
+  background:#4d7192;
+  margin:0 14px;
+  flex:none;
+}
+.contact a{
+  color:inherit;
+  text-decoration:none;
+  border-bottom:1px solid transparent;
+  transition:border-color .15s, color .15s;
+}
+.contact a:hover{ color:#fff; border-bottom-color:var(--accent-soft); }
+
+/* Print / download button */
+.print-btn{
+  appearance:none;
+  border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.08);
+  color:#fff;
+  font:inherit;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:.07em;
+  text-transform:uppercase;
+  padding:9px 16px;
+  border-radius:6px;
+  cursor:pointer;
+  white-space:nowrap;
+  transition:background .15s, border-color .15s;
+}
+.print-btn:hover{ background:rgba(255,255,255,.17); border-color:rgba(255,255,255,.6); }
+.print-btn:focus-visible{ outline:2px solid var(--accent-soft); outline-offset:2px; }
+
+/* ── Body ────────────────────────────────────────────────────── */
+.body{ padding:34px 44px 44px; }
+
+.section{ margin-bottom:30px; }
+.section:last-child{ margin-bottom:0; }
+
+.section-title{
+  position:relative;
+  margin:0 0 16px;
+  padding-bottom:8px;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--navy);
+  border-bottom:1px solid var(--line);
+}
+.section-title::after{
+  content:"";
+  position:absolute;
+  left:0; bottom:-1px;
+  width:44px; height:2px;
+  background:var(--accent);
+}
+
+/* Summary */
+.summary{ margin:0; color:var(--text); max-width:74ch; }
+
+/* ── Skills grid ─────────────────────────────────────────────── */
+.skills-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px 32px;
+}
+.skills-grid h4{
+  margin:0 0 5px;
+  font-size:13px;
+  font-weight:700;
+  color:var(--navy);
+}
+.skills-grid p{ margin:0; font-size:14px; color:var(--muted); }
+
+/* ── Experience entries ──────────────────────────────────────── */
+.entry{
+  padding-bottom:20px;
+  margin-bottom:20px;
+  border-bottom:1px solid var(--line-soft);
+  break-inside:avoid;
+}
+.entry:last-child{ border-bottom:none; padding-bottom:0; margin-bottom:0; }
+
+.entry-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:16px;
+  flex-wrap:wrap;
+}
+.entry-head h3{
+  margin:0;
+  font-size:16px;
+  font-weight:700;
+  color:var(--navy);
+  letter-spacing:-.1px;
+}
+.dates{
+  font-size:12.5px;
+  font-weight:600;
+  color:var(--muted);
+  white-space:nowrap;
+  font-variant-numeric:tabular-nums;
+  letter-spacing:.02em;
+}
+.org{
+  margin:3px 0 11px;
+  font-size:13.5px;
+  font-weight:600;
+  color:var(--accent);
+}
+.entry ul{ margin:0; padding-left:18px; }
+.entry li{ margin-bottom:6px; font-size:14px; color:var(--text); }
+.entry li:last-child{ margin-bottom:0; }
+.entry li::marker{ color:#9fb3c6; }
+.entry strong{ color:var(--navy); font-weight:600; }
+
+/* Education / certifications */
+.entry.compact{ padding-bottom:14px; margin-bottom:14px; }
+.entry.compact .org{ margin-bottom:0; }
+
+.cert-list{
+  margin:0;
+  padding-left:18px;
+  columns:2;
+  column-gap:32px;
+  font-size:14px;
+  color:var(--text);
+}
+.cert-list li{ margin-bottom:6px; break-inside:avoid; }
+.cert-list li::marker{ color:#9fb3c6; }
+
+/* Footer note */
+.note{
+  margin:28px 0 0;
+  padding-top:16px;
+  border-top:1px solid var(--line-soft);
+  font-size:12.5px;
+  font-style:italic;
+  color:var(--muted);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════════════════════════════ */
+@media (max-width:640px){
+  body{ padding:16px 12px 32px; font-size:14.5px; }
+  .header{ padding:26px 22px 24px; }
+  .body{ padding:24px 22px 30px; }
+  h1{ font-size:26px; }
+  .skills-grid{ grid-template-columns:1fr; gap:16px; }
+  .cert-list{ columns:1; }
+  .entry-head{ flex-direction:column; gap:2px; }
+  .section{ margin-bottom:26px; }
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   PRINT / PDF
+   ═══════════════════════════════════════════════════════════════ */
+@page{ size:A4; margin:12mm; }
+
+@media print{
+  body{
+    padding:0;
+    background:#fff;
+    font-size:10.5pt;
+  }
+  .page{
+    max-width:none;
+    margin:0;
+    border-radius:0;
+    box-shadow:none;
+  }
+  .print-btn{ display:none; }
+  .header{
+    padding:22px 26px 20px;
+    -webkit-print-color-adjust:exact;
+    print-color-adjust:exact;
+  }
+  .body{ padding:22px 26px 26px; }
+  .section{ margin-bottom:20px; break-inside:avoid; }
+  .entry{ break-inside:avoid; }
+  .entry-head h3{ font-size:12pt; }
+  a{ color:inherit; text-decoration:none; }
+}
+</style>
+</head>
+
+<body>
+<main class="page">
+
+  <!-- ══════════════════════════════════════════════════════════
+       HEADER — name, title, contact
+       ══════════════════════════════════════════════════════════ -->
+  <header class="header">
+    <div class="header-top">
+      <div>
+        <h1>Alex Morgan</h1>
+        <p class="role">Senior Strategy &amp; Operations Manager</p>
+      </div>
+      <button class="print-btn" type="button" onclick="window.print()">Download PDF</button>
+    </div>
+
+    <ul class="contact">
+      <li><a href="mailto:alex.morgan@example.com">alex.morgan@example.com</a></li>
+      <li><a href="tel:+440000000000">+44 (0) 20 0000 0000</a></li>
+      <li>London, United Kingdom</li>
+      <li><a href="https://linkedin.com/in/your-handle">linkedin.com/in/your-handle</a></li>
+      <li><a href="https://github.com/your-handle">github.com/your-handle</a></li>
+    </ul>
+  </header>
+
+  <div class="body">
+
+    <!-- ════════════════════════════════════════════════════════
+         PROFESSIONAL SUMMARY
+         ════════════════════════════════════════════════════════ -->
+    <section class="section">
+      <h2 class="section-title">Professional Summary</h2>
+      <p class="summary">
+        Commercially focused operations leader with 9+ years of experience across technology,
+        logistics and professional services. Track record of translating business strategy into
+        measurable operational outcomes — delivering <strong>£4.2M</strong> in annualised cost
+        savings, scaling cross-functional teams to 40+ people, and leading transformation
+        programmes across EMEA. Combines rigorous analytical thinking with strong stakeholder
+        management at board level.
+      </p>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════════
+         CORE COMPETENCIES
+         ════════════════════════════════════════════════════════ -->
+    <section class="section">
+      <h2 class="section-title">Core Competencies</h2>
+      <div class="skills-grid">
+        <div>
+          <h4>Strategy &amp; Planning</h4>
+          <p>Operating model design, market analysis, business case development, multi-year roadmap planning, OKR frameworks.</p>
+        </div>
+        <div>
+          <h4>Commercial &amp; Financial</h4>
+          <p>P&amp;L ownership, budgeting and forecasting, vendor negotiation, pricing strategy, ROI modelling.</p>
+        </div>
+        <div>
+          <h4>Operations &amp; Delivery</h4>
+          <p>Process re-engineering, Lean/Six Sigma, programme governance, risk management, change management.</p>
+        </div>
+        <div>
+          <h4>Leadership &amp; Analytics</h4>
+          <p>Cross-functional team leadership, executive stakeholder management, SQL and BI reporting, KPI dashboarding.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════════
+         PROFESSIONAL EXPERIENCE
+         ════════════════════════════════════════════════════════ -->
+    <section class="section">
+      <h2 class="section-title">Professional Experience</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Senior Strategy &amp; Operations Manager</h3>
+          <span class="dates">Mar 2021 — Present</span>
+        </div>
+        <p class="org">Northwind Technologies · London, UK</p>
+        <ul>
+          <li>Led a <strong>£4.2M</strong> annualised cost-reduction programme across three business units, delivering 18% margin improvement within 14 months.</li>
+          <li>Designed and implemented a new operating model covering 40+ staff across product, operations and customer success, reducing delivery cycle time by <strong>32%</strong>.</li>
+          <li>Owned the annual planning cycle for a <strong>£28M</strong> budget, partnering with Finance to build quarterly forecasts with under 3% variance.</li>
+          <li>Chaired fortnightly executive steering committees, reporting programme status and risk to the C-suite and Board.</li>
+          <li>Introduced a KPI dashboard adopted by 6 departments, cutting manual reporting effort by ~20 hours per month.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Operations Manager</h3>
+          <span class="dates">Jun 2018 — Feb 2021</span>
+        </div>
+        <p class="org">Brightline Logistics · Manchester, UK</p>
+        <ul>
+          <li>Managed a team of <strong>22</strong> across scheduling, dispatch and customer operations, improving on-time delivery from 87% to <strong>96%</strong>.</li>
+          <li>Delivered a Lean Six Sigma process re-engineering initiative that reduced order handling time by 27% and annual overtime costs by £310K.</li>
+          <li>Negotiated renewal of three key supplier contracts, securing £1.1M of value over the contract term.</li>
+          <li>Built and coached a first-line management layer, reducing voluntary staff attrition from 24% to 11% in 18 months.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Business Analyst</h3>
+          <span class="dates">Sep 2015 — May 2018</span>
+        </div>
+        <p class="org">Halcyon Consulting Group · London, UK</p>
+        <ul>
+          <li>Supported 7 client engagements across financial services and retail, producing market assessments and commercial business cases.</li>
+          <li>Developed financial models and scenario analyses used in client board-level investment decisions exceeding <strong>£50M</strong>.</li>
+          <li>Automated recurring reporting using SQL and Excel, saving an estimated 15 hours per week per engagement team.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════════
+         EDUCATION
+         ════════════════════════════════════════════════════════ -->
+    <section class="section">
+      <h2 class="section-title">Education</h2>
+
+      <article class="entry compact">
+        <div class="entry-head">
+          <h3>Master of Business Administration (MBA)</h3>
+          <span class="dates">2019 — 2021</span>
+        </div>
+        <p class="org">London Business School · Distinction</p>
+      </article>
+
+      <article class="entry compact">
+        <div class="entry-head">
+          <h3>BSc (Hons) Economics &amp; Management</h3>
+          <span class="dates">2012 — 2015</span>
+        </div>
+        <p class="org">University of Manchester · First Class Honours</p>
+      </article>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════════
+         CERTIFICATIONS & AWARDS
+         ════════════════════════════════════════════════════════ -->
+    <section class="section">
+      <h2 class="section-title">Certifications &amp; Awards</h2>
+      <ul class="cert-list">
+        <li>Project Management Professional (PMP) — PMI, 2022</li>
+        <li>Lean Six Sigma Green Belt — 2019</li>
+        <li>Certified Scrum Product Owner (CSPO) — 2021</li>
+        <li>Chartered Management Institute (CMI) — Member</li>
+        <li>Northwind Values Award — Operational Excellence, 2023</li>
+        <li>Dean's List, London Business School — 2020</li>
+      </ul>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════════
+         LANGUAGES  (delete if not required)
+         ════════════════════════════════════════════════════════ -->
+    <section class="section">
+      <h2 class="section-title">Languages</h2>
+      <p class="summary">
+        English (native) · French (professional working proficiency) · Spanish (conversational)
+      </p>
+    </section>
+
+    <p class="note">References available upon request.</p>
+
+  </div>
+</main>
+</body>
+</html>
